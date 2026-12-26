@@ -1,1 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="256" viewBox="0 0 1280 256">
+  <title>ALGORANGLE</title>
+  <rect width="1280" height="256" fill="#161616"/>
+  <g transform="translate(498.88000 -4.30000) scale(2.52)">
+<defs>
+  <mask id="slash-clearance" maskUnits="userSpaceOnUse" x="-8" y="-11.5" width="128" height="128">
+    <rect x="-8" y="-11.5" width="128" height="128" fill="white"/>
+    <polygon points="29.50000,82.00000 62.01500,39.00000 74.48012,39.00000 41.50000,82.00000" fill="black" stroke="black" stroke-width="4.8" stroke-linejoin="miter"/>
+  </mask>
+</defs>
+<g mask="url(#slash-clearance)"><g fill="#65DDC4" fill-rule="evenodd">
+<path d="M10 82 45 23H57V82H45V63H33.27119L22 82Z M45 38V53H36.10169Z"/>
+<path d="M60 82V23H72L88.7 34.8 82.4 45.7 102 82H90L72 44.36545V82Z"/>
+</g></g>
+<polygon points="29.50000,82.00000 62.01500,39.00000 74.48012,39.00000 41.50000,82.00000" fill="#65DDC4"/>
 
+  </g>
+</svg>
