@@ -1,4 +1,4 @@
-<a href="https://algorangle.algo.xyz/"><img src="https://raw.githubusercontent.com/ALGORANGLE/ALGORANGLE/main/banner.svg" width="100%" alt="ALGORANGLE"></a>
+<a href="https://algorangle.algo.xyz/"><img src="https://raw.githubusercontent.com/ALGORANGLE/ALGORANGLE/b5804a3abfba008e56a6be4bb3b4b4737aadd6e5/banner.svg" width="100%" alt="ALGORANGLE"></a>
 
 # ALGORANGLE · Algorand portfolio tracker & crypto swaps
 
