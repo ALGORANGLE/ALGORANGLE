@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="288" viewBox="0 0 1280 288">
+<title>ALGORANGLE</title>
+<defs>
+  <linearGradient id="depth" x2="0" y2="1"><stop stop-color="#65ddc4" stop-opacity=".26"/><stop offset="1" stop-color="#65ddc4" stop-opacity="0"/></linearGradient>
+  <linearGradient id="fade"><stop stop-color="#161616"/><stop offset=".48" stop-color="#161616"/><stop offset=".73" stop-color="#161616" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1280" height="288" rx="24" fill="#161616"/>
+<path stroke="#262626" stroke-width="1.5" d="M600 68H1280M600 144H1280M600 220H1280M740 0V288M880 0V288M1020 0V288M1160 0V288"/>
+<path fill="url(#depth)" d="M600 245 684 207 718 216 753 188 777 198 830 130 851 145 872 139 906 180 935 165 961 174 1020 91 1045 108 1067 99 1100 136 1124 129 1148 141 1198 68H1280V288H600Z"/>
+<g fill="none" stroke-linejoin="round" stroke-width="5">
+<path stroke="#65ddc4" d="M600 245 684 207 718 216 753 188 777 198 830 130 851 145 872 139 906 180 935 165 961 174 1020 91 1045 108 1067 99 1100 136 1124 129 1148 141 1198 68"/>
+<path stroke="#ff8c8c" d="M684 207 718 216M753 188 777 198M830 130 851 145M872 139 906 180M935 165 961 174M1020 91 1045 108M1067 99 1100 136M1124 129 1148 141"/>
+<path stroke="#65ddc4" stroke-width="2" stroke-dasharray="6 7" d="M1198 68H1280"/>
+</g>
+<circle cx="1198" cy="68" r="23" fill="#65ddc4" opacity=".16"/>
+<circle cx="1198" cy="68" r="9" fill="#65ddc4"/>
+<rect width="1280" height="288" fill="url(#fade)" rx="24"/>
+<g transform="translate(45 60) scale(1.6)">
+<defs>
+  <mask id="slash-clearance" maskUnits="userSpaceOnUse" x="-8" y="-11.5" width="128" height="128">
+    <rect x="-8" y="-11.5" width="128" height="128" fill="white"/>
+    <polygon points="29.50000,82.00000 62.01500,39.00000 74.48012,39.00000 41.50000,82.00000" fill="black" stroke="black" stroke-width="4.8" stroke-linejoin="miter"/>
+  </mask>
+</defs>
+<g mask="url(#slash-clearance)"><g fill="#65DDC4" fill-rule="evenodd">
+<path d="M10 82 45 23H57V82H45V63H33.27119L22 82Z M45 38V53H36.10169Z"/>
+<path d="M60 82V23H72L88.7 34.8 82.4 45.7 102 82H90L72 44.36545V82Z"/>
+</g></g>
+<polygon points="29.50000,82.00000 62.01500,39.00000 74.48012,39.00000 41.50000,82.00000" fill="#65DDC4"/>
+
+  </g>
+
+<text x="225" y="167" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="66" letter-spacing="1" fill="#fff">ALGORANGLE</text>
+</svg>
